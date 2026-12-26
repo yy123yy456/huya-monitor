@@ -1,0 +1,15 @@
+# 运行产物（不该进仓库）
+logs/
+__pycache__/
+*.pyc
+*.pid
+*.lock
+state.json
+
+# 个人配置（可能含 Server 酱密钥，只提交 config.example.json）
+config.json
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
